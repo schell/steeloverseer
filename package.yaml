@@ -57,6 +57,7 @@ library:
     - aeson         >= 0.8
     - ansi-terminal >= 0.6.2
     - process       >= 1.6 && < 1.7
+    - time
     - unix
   other-modules: []
 
