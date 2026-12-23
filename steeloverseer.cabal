@@ -60,13 +60,14 @@ library
     , base >=4.0 && <5.0
     , bytestring >=0.10
     , exceptions
-    , fsnotify ==0.3.*
+    , fsnotify >=0.3 && <0.5
     , managed >=1.0.1
     , process ==1.6.*
     , regex-tdfa >=1.2
     , stm >=2.4
     , streaming >=0.1.0 && <0.3
     , text >=1.2
+    , time
     , unix
     , yaml >=0.8
   default-language: Haskell2010
@@ -96,7 +97,7 @@ executable sos
     , directory >=1.2
     , exceptions
     , filepath >=1.3
-    , fsnotify ==0.3.*
+    , fsnotify >=0.3 && <0.5
     , managed >=1.0.1
     , optparse-applicative >=0.11
     , regex-tdfa >=1.2
@@ -134,7 +135,7 @@ test-suite spec
     , base >=4.0 && <5.0
     , bytestring >=0.10
     , exceptions
-    , fsnotify ==0.3.*
+    , fsnotify >=0.3 && <0.5
     , hspec
     , managed >=1.0.1
     , regex-tdfa >=1.2

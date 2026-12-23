@@ -43,7 +43,7 @@ dependencies:
   - base >= 4.0 && < 5.0
   - bytestring >= 0.10
   - exceptions
-  - fsnotify >= 0.3 && < 0.4
+  - fsnotify >= 0.3 && < 0.5
   - managed >= 1.0.1
   - regex-tdfa >= 1.2
   - stm >= 2.4
@@ -57,6 +57,7 @@ library:
     - aeson         >= 0.8
     - ansi-terminal >= 0.6.2
     - process       >= 1.6 && < 1.7
+    - time
     - unix
   other-modules: []
 
