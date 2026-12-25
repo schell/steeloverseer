@@ -28,7 +28,7 @@ Usage
 
 See `sos --help` to get started:
 
-    Steel Overseer 2.0.2
+    Steel Overseer 2.2.0.0
 
     Usage: sos [TARGET] [--rcfile ARG] [-c|--command COMMAND] [-p|--pattern PATTERN]
                [-e|--exclude PATTERN]
