@@ -31,7 +31,7 @@ import qualified Streaming.Prelude as S
 import qualified System.FSNotify.Streaming as FSNotify
 
 version :: String
-version = "Steel Overseer 2.0.2"
+version = "Steel Overseer 2.2.0.0"
 
 data Options = Options
   { optTarget   :: FilePath
